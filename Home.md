@@ -8,8 +8,8 @@ We have successfully developed the Mini Todo Management web application. Now it'
 
 ## 1.  Login Page
 URL : http://localhost:8080/login
-Username: admin
-Password: admin
+* Username: admin
+* Password: admin
 
 ![image](https://user-images.githubusercontent.com/71889452/204076459-92a84b0c-c4c4-4a7a-8218-4835123d8986.png)
 ## 2.  Home Page
